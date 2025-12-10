@@ -1,0 +1,55 @@
+FOLD 1/5
+Training on GPU with 66266 samples...
+  normal: 16567 samples - MAE=0.8672, RMSE=1.1557
+  cell_blind: 3344 samples - MAE=0.8449, RMSE=1.1187
+  drug_blind: 3228 samples - MAE=0.8330, RMSE=1.0981
+  double_blind: 2130 samples - MAE=0.8648, RMSE=1.1610
+
+FOLD 2/5
+Training on GPU with 66266 samples...
+  normal: 16567 samples - MAE=0.8644, RMSE=1.1526
+  cell_blind: 3347 samples - MAE=0.8902, RMSE=1.1753
+  drug_blind: 3485 samples - MAE=0.8929, RMSE=1.1830
+  double_blind: 2087 samples - MAE=0.8529, RMSE=1.1481
+
+FOLD 3/5
+Training on GPU with 66266 samples...
+  normal: 16567 samples - MAE=0.8523, RMSE=1.1303
+  cell_blind: 3296 samples - MAE=0.8422, RMSE=1.1309
+  drug_blind: 3446 samples - MAE=0.8613, RMSE=1.1290
+  double_blind: 2102 samples - MAE=0.8396, RMSE=1.1145
+
+FOLD 4/5
+Training on GPU with 66267 samples...
+  normal: 16566 samples - MAE=0.8700, RMSE=1.1555
+  cell_blind: 3296 samples - MAE=0.9012, RMSE=1.1943
+  drug_blind: 3513 samples - MAE=0.8603, RMSE=1.1353
+  double_blind: 2095 samples - MAE=0.8681, RMSE=1.1392
+
+FOLD 5/5
+Training on GPU with 66267 samples...
+  normal: 16566 samples - MAE=0.8578, RMSE=1.1477
+  cell_blind: 3302 samples - MAE=0.8401, RMSE=1.1302
+  drug_blind: 3537 samples - MAE=0.7930, RMSE=1.0513
+  double_blind: 2088 samples - MAE=0.8642, RMSE=1.1549
+AGGREGATED RESULTS ACROSS ALL FOLDS
+NORMAL:
+  MAE  : 0.8623 +- 0.0065
+  MSE  : 1.3189 +- 0.0217
+  RMSE : 1.1484 +- 0.0095
+
+CELL_BLIND:
+  MAE  : 0.8637 +- 0.0264
+  MSE  : 1.3231 +- 0.0681
+  RMSE : 1.1499 +- 0.0294
+
+DRUG_BLIND:
+  MAE  : 0.8481 +- 0.0334
+  MSE  : 1.2549 +- 0.0972
+  RMSE : 1.1194 +- 0.0436
+
+DOUBLE_BLIND:
+  MAE  : 0.8579 +- 0.0105
+  MSE  : 1.3079 +- 0.0369
+
+  RMSE : 1.1435 +- 0.0162
